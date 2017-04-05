@@ -15,7 +15,7 @@ We will run through briefly how by installing Python into the OS allows student 
 ### Master the basics
 With just the introductions to basic topics, one should be able to code simple program and attempt to write [algorithms](https://www.careercup.com/question?id=5707346257903616)!
 * [Data Types with emphasis on String manipulation](https://github.com/wwcodekl/python102/blob/master/Python102_DataTypes.ipynb)
-* Variables and Reassignments
+* [Variables and Reassignments](https://github.com/wwcodekl/python102/blob/master/Python102_VariablesAndReassignment.ipynb)
 * Operator and Operands
 * Flow Controls
 * Date Structures
