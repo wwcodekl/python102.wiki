@@ -37,3 +37,7 @@ Some fun project for beginners:-
 * [Calculator](https://www.digitalocean.com/community/tutorials/how-to-make-a-simple-calculator-program-in-python-3)
 * [Rock Paper Scissors](https://thehelloworldprogram.com/python/python-game-rock-paper-scissors/)
 * [Tic Tac Toe](https://inventwithpython.com/chapter10.html)
+
+## Credits
+* [How to think like a computer scientist](http://interactivepython.org/runestone/static/thinkcspy/index.html)
+* [Automate the Boring Stuff](https://automatetheboringstuff.com)
