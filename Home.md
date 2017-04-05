@@ -10,10 +10,10 @@ Important concepts to grasp:-
 We will run through briefly how by installing Python into the OS allows student to run Python program. Some explanation need to be on the area of:-
 * Interpreter vs. Compiler to convert source code to byte code and eventually binary form
 * Executing program in REPL (shell mode), .py file (source code) and Jupyter Notebook (activecode)
-* Make it clear to students that Python is backend language and how web pages are built with HTML/CSS using typically Django/Flask framework
+* Make it clear to students that Python is backend language and how web pages are built with HTML/CSS using typically [Django](https://www.djangoproject.com/)/[Flask](http://flask.pocoo.org/docs/0.12/) framework
 
 ### Master the basics
-With just the introductions to basic topics, one should be able to code simple program and attempt to write algorithms!
+With just the introductions to basic topics, one should be able to code simple program and attempt to write [algorithms](https://www.careercup.com/question?id=5707346257903616)!
 * Data Types with emphasis on String manipulation 
 * Variables and Reassignments
 * Operator and Operands
