@@ -13,3 +13,29 @@ A compiler reads the program and translates it completely before the program sta
 ![Compiler Illustration](http://interactivepython.org/runestone/static/thinkcspy/_images/compile.png)
 
 Many modern languages use both processes. They are first compiled into a lower level language, called byte code, and then interpreted by a program called a virtual machine. Python uses both processes, but because of the way programmers interact with it, it is usually considered an interpreted language.
+
+# Executing Python Program
+There are three ways to use the Python interpreter:-
+* Shell Mode
+* Program Mode
+* Activecode Interpreter
+
+## Shell Mode
+In shell mode, you type Python expressions into the Python shell, and the interpreter immediately shows the result. The example below shows the Python shell at work.
+
+![Python Shell](https://thehelloworldprogram.com/app/uploads/2014/06/20140531_python_bytes01.03idle04.png)
+
+The `>>>` is called the Python prompt. The interpreter uses the prompt to indicate that it is ready for instructions. Working directly in the interpreter is convenient for testing short bits of code because you get immediate feedback. Think of it as scratch paper used to help you work out problems.
+
+## Program Mode
+You can write an entire program by placing lines of Python instructions in a file and then use the interpreter to execute the contents of the file as a whole. Such a file is often referred to as source code. 
+
+![Program Mode](https://i.imgur.com/TFUBm.png)
+
+By convention, files that contain Python programs have names that end with `.py` . Following this convention will help your operating system and other programs identify a file as containing python code.
+
+## Activecode Interpreter
+Activecode interpreter allows you to execute Python code right in the text itself (right from the web browser). Although this is certainly not the way real programs are written, it provides an excellent environment for learning a programming language like Python since you can experiment with the language as you are reading.
+
+![Jupyter Notebook](https://lh3.googleusercontent.com/-ln7_kOCLMew/VpEB8D78xbI/AAAAAAAAY6k/WrGHQ1DZibY/s1600/interface_magic.png)
+
