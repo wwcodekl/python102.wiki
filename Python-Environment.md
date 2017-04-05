@@ -7,7 +7,9 @@ Python is an example of a high-level language; other high-level languages you mi
 Two kinds of programs process high-level languages into low-level languages: interpreters and compilers. An interpreter reads a high-level program and executes it, meaning that it does what the program says. It processes the program a little at a time, alternately reading lines and performing computations.
 
 ![Interpreter Illustration](http://interactivepython.org/runestone/static/thinkcspy/_images/interpret.png)
+
 A compiler reads the program and translates it completely before the program starts running. In this case, the high-level program is called the source code, and the translated program is called the object code or the executable. Once a program is compiled, you can execute it repeatedly without further translation.
 
 ![Compiler Illustration](http://interactivepython.org/runestone/static/thinkcspy/_images/compile.png)
+
 Many modern languages use both processes. They are first compiled into a lower level language, called byte code, and then interpreted by a program called a virtual machine. Python uses both processes, but because of the way programmers interact with it, it is usually considered an interpreted language.
