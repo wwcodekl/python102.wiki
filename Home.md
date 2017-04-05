@@ -6,7 +6,7 @@ Important concepts to grasp:-
 * Master the basics
 * Reusability of code
 
-### Python Environment
+### [Python Environment](https://github.com/wwcodekl/python102/wiki/Python-Environment)
 We will run through briefly how by installing Python into the OS allows student to run Python program. Some explanation need to be on the area of:-
 * Interpreter vs. Compiler to convert source code to byte code and eventually binary form
 * Executing program in REPL (shell mode), .py file (source code) and Jupyter Notebook (activecode)
