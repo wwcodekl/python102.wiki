@@ -30,6 +30,15 @@ With that, we'll emphasize on:-
 * How functions can be have various parameters with the same name (different signature). It is important to recognize which is a function and learn how to use help keyword to use the built-in function
 * How we can simply import classes written by others
 
+## What you'll learn
+* How to create simple program with the basics
+* How to create class with functions
+
+## What you'll need
+* Python 3.x installed
+* Jupyter Notebook installed (for simple program execution)
+* A text editor (i.e. Notebook++, Visual Studio Code, Atom)
+
 ## Learn by Doing
 Some fun project for beginners:-
 * [Fun Projects 1](http://usingpython.com/programs/)
