@@ -2,11 +2,11 @@
 Target Audience: Non-programmer / beginner
 Material is built on top of previous workshop in [Python 101](https://github.com/sweemeng/WWCKL-python-101).   
 Important concepts to grasp:-
-* Setting up of Environment
+* Python Environment
 * Master the basics
 * Reusability of code
 
-### Setting up of Environment
+### Python Environment
 We will run through briefly how by installing Python into the OS allows student to run Python program. Some explanation need to be on the area of:-
 * Interpreter vs. Compiler to convert source code to byte code and eventually binary form
 * Executing program in REPL (shell mode), .py file (source code) and Jupyter Notebook (activecode)
