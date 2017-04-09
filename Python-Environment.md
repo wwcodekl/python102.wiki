@@ -39,6 +39,8 @@ The command-line interface, sometimes referred to as the CLI, is a tool into whi
 
 The application or user interface that accepts your typed responses and displays the data on the screen is called a `shell`. The most common these days is the Bash shell, which is the default on Linux and Mac systems in the Terminal application. By default, Windows systems only include the anemic Command Prompt application (which is nowhere near the power of Bash).
 
+![Shell](https://i.stack.imgur.com/OxQZi.gif)
+
 Credits:- [Command Line Primer for Begineers](http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything)
 
 ## Activecode Interpreter
