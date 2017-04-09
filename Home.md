@@ -16,8 +16,8 @@ We will run through briefly how by installing Python into the OS allows student 
 With just the introductions to basic topics, one should be able to code simple program and attempt to write [algorithms](https://www.careercup.com/question?id=5707346257903616)!
 * [Data Types with emphasis on String manipulation](https://github.com/wwcodekl/python102/blob/master/Python102_DataTypes.ipynb)
 * [Variables and Reassignments](https://github.com/wwcodekl/python102/blob/master/Python102_VariablesAndReassignment.ipynb)
-* Operator and Operands
-* Flow Controls
+* [Operator and Operands](https://github.com/wwcodekl/python102/blob/master/Python102_Operators%20and%20Operands.ipynb)
+* [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
 * Date Structures
 * Looping
 * Statements and Expressions
