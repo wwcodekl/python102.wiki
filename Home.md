@@ -1,5 +1,5 @@
 # What's in Python 102?
-Target Audience: Non-programmer / beginner
+Target Audience: Non-programmer / beginner  
 Material is built on top of previous workshop in [Python 101](https://github.com/sweemeng/WWCKL-python-101).   
 Important concepts to grasp:-
 * Python Environment
