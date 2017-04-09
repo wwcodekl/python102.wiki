@@ -28,11 +28,18 @@ In shell mode, you type Python expressions into the Python shell, and the interp
 The `>>>` is called the Python prompt. The interpreter uses the prompt to indicate that it is ready for instructions. Working directly in the interpreter is convenient for testing short bits of code because you get immediate feedback. Think of it as scratch paper used to help you work out problems.
 
 ## Program Mode
-You can write an entire program by placing lines of Python instructions in a file and then use the interpreter to execute the contents of the file as a whole. Such a file is often referred to as source code. 
+You can write an entire program by placing lines of Python instructions in a file and then use the interpreter to execute the contents of the file as a whole through Command Line (CLI). Such a file is often referred to as source code. 
 
 ![Program Mode](https://i.imgur.com/TFUBm.png)
 
 By convention, files that contain Python programs have names that end with `.py` . Following this convention will help your operating system and other programs identify a file as containing python code.
+
+### Command Line Interface (CLI)
+The command-line interface, sometimes referred to as the CLI, is a tool into which you can type text commands to perform specific tasks—in contrast to the mouse's pointing and clicking on menus and buttons. 
+
+The application or user interface that accepts your typed responses and displays the data on the screen is called a `shell`. The most common these days is the Bash shell, which is the default on Linux and Mac systems in the Terminal application. By default, Windows systems only include the anemic Command Prompt application (which is nowhere near the power of Bash).
+
+Credits:- [Command Line Primer for Begineers](http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything)
 
 ## Activecode Interpreter
 Activecode interpreter allows you to execute Python code right in the text itself (right from the web browser). Although this is certainly not the way real programs are written, it provides an excellent environment for learning a programming language like Python since you can experiment with the language as you are reading.
