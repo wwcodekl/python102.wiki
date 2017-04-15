@@ -19,7 +19,7 @@ With just the introductions to basic topics, one should be able to code simple p
 * [Operator and Operands](https://github.com/wwcodekl/python102/blob/master/Python102_Operators%20and%20Operands.ipynb)
 * [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
 * [Data Structures](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
-* Looping
+* [Looping](https://github.com/wwcodekl/python102/blob/master/Python102_Looping.ipynb)
 * Statements and Expressions
 * Input and Sanitization
 
