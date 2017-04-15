@@ -18,7 +18,7 @@ With just the introductions to basic topics, one should be able to code simple p
 * [Variables and Reassignments](https://github.com/wwcodekl/python102/blob/master/Python102_VariablesAndReassignment.ipynb)
 * [Operator and Operands](https://github.com/wwcodekl/python102/blob/master/Python102_Operators%20and%20Operands.ipynb)
 * [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
-* Date Structures
+* Data Structures
 * Looping
 * Statements and Expressions
 * Input and Sanitization
