@@ -20,7 +20,7 @@ With just the introductions to basic topics, one should be able to code simple p
 * [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
 * [Data Structures](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
 * [Looping](https://github.com/wwcodekl/python102/blob/master/Python102_Looping.ipynb)
-* Statements and Expressions
+* [Statements and Expressions](https://github.com/wwcodekl/python102/blob/master/Python102_StatementsAndExpressions.ipynb)
 * Input and Sanitization
 
 ### Reusability of Code
