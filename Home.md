@@ -21,7 +21,7 @@ With just the introductions to basic topics, one should be able to code simple p
 * [Data Structures](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
 * [Looping](https://github.com/wwcodekl/python102/blob/master/Python102_Looping.ipynb)
 * [Statements and Expressions](https://github.com/wwcodekl/python102/blob/master/Python102_StatementsAndExpressions.ipynb)
-* Input and Sanitization
+* [Input and Sanitization](https://github.com/wwcodekl/python102/blob/master/Python102_InputAndSanitization.ipynb)
 
 ### Reusability of Code
 The main understanding here is developers typically do not need to reinvent the wheel. Codes written by others can be reuse by many through the concept of Class and Function.
@@ -29,6 +29,7 @@ The main understanding here is developers typically do not need to reinvent the 
 With that, we'll emphasize on:-
 * How functions can be have various parameters with the same name (different signature). It is important to recognize which is a function and learn how to use help keyword to use the built-in function
 * How we can simply import classes written by others
+* [Functions and Modules](https://github.com/wwcodekl/python102/blob/master/Python102_FunctionAndModule.ipynb)
 
 ## What you'll learn
 * How to create simple program with the basics
