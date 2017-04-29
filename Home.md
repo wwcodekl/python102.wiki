@@ -14,6 +14,9 @@ We will run through briefly how by installing Python into the OS allows student 
 
 ### Master the basics
 With just the introductions to basic topics, one should be able to code simple program and attempt to write [algorithms](https://www.careercup.com/question?id=5707346257903616)!
+
+Before you write code, know that there is something call [The Zen of Python](https://www.python.org/dev/peps/pep-0020/). Pythoneers hold readability very dearly, specifically the [indentation of space](https://www.google.com/search?q=indentation+of+space+%2B+python&safe=active&rlz=1C1CHBF_enMY735MY735&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjK5KeNzcjTAhVKOY8KHYiFDfcQ_AUIBigB&biw=1600&bih=745#imgrc=H0mWCRMGVW7OKM:).
+
 * [Data Types with emphasis on String manipulation](https://github.com/wwcodekl/python102/blob/master/Python102_DataTypes.ipynb)
 * [Variables and Reassignments](https://github.com/wwcodekl/python102/blob/master/Python102_VariablesAndReassignment.ipynb)
 * [Operator and Operands](https://github.com/wwcodekl/python102/blob/master/Python102_Operators%20and%20Operands.ipynb)
