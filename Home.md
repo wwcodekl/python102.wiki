@@ -24,6 +24,7 @@ Before you write code, know that there is something call [The Zen of Python](htt
 * Break to work on To-Do List - Menu
 * [Operator and Operands](https://github.com/wwcodekl/python102/blob/master/Python102_Operators%20and%20Operands.ipynb)
 * [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
+* Break to work on To-Do List - Flow Control 
 * [Data Structure Part 2](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
 * [Looping](https://github.com/wwcodekl/python102/blob/master/Python102_Looping.ipynb)
 * [Statements and Expressions](https://github.com/wwcodekl/python102/blob/master/Python102_StatementsAndExpressions.ipynb)
