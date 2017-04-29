@@ -26,7 +26,9 @@ Before you write code, know that there is something call [The Zen of Python](htt
 * [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
 * Break to work on To-Do List - Flow Control 
 * [Data Structure Part 2](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
+* Break to work on To-Do List - Data Structure
 * [Looping](https://github.com/wwcodekl/python102/blob/master/Python102_Looping.ipynb)
+* Break to work on To-Do List - Looping  
 * [Statements and Expressions](https://github.com/wwcodekl/python102/blob/master/Python102_StatementsAndExpressions.ipynb)
 
 ### Reusability of Code
