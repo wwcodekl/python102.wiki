@@ -34,6 +34,7 @@ With that, we'll emphasize on:-
 ## What you'll learn
 * How to create simple program with the basics
 * How to create class with functions
+* Create simple To-Do list program (no UI)
 
 ## What you'll need
 * Python 3.x installed
