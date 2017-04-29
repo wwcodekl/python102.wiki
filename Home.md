@@ -17,11 +17,12 @@ With just the introductions to basic topics, one should be able to code simple p
 
 Before you write code, know that there is something call [The Zen of Python](https://www.python.org/dev/peps/pep-0020/). Pythoneers hold readability very dearly, specifically the [indentation of space](https://www.google.com/search?q=indentation+of+space+%2B+python&safe=active&rlz=1C1CHBF_enMY735MY735&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjK5KeNzcjTAhVKOY8KHYiFDfcQ_AUIBigB&biw=1600&bih=745#imgrc=H0mWCRMGVW7OKM:).
 
-* [Data Types with emphasis on String manipulation](https://github.com/wwcodekl/python102/blob/master/Python102_DataTypes.ipynb)
+* [Data Types](https://github.com/wwcodekl/python102/blob/master/Python102_DataTypes.ipynb)
+* [Data Structure Part 1: String](https://github.com/wwcodekl/python102/blob/master/Python102_String.ipynb)
 * [Variables and Reassignments](https://github.com/wwcodekl/python102/blob/master/Python102_VariablesAndReassignment.ipynb)
 * [Operator and Operands](https://github.com/wwcodekl/python102/blob/master/Python102_Operators%20and%20Operands.ipynb)
 * [Flow Controls](https://github.com/wwcodekl/python102/blob/master/Python102_FlowControl.ipynb)
-* [Data Structures](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
+* [Data Structure Part 2](https://github.com/wwcodekl/python102/blob/master/Python102_DataStructure.ipynb)
 * [Looping](https://github.com/wwcodekl/python102/blob/master/Python102_Looping.ipynb)
 * [Statements and Expressions](https://github.com/wwcodekl/python102/blob/master/Python102_StatementsAndExpressions.ipynb)
 * [Input and Sanitization](https://github.com/wwcodekl/python102/blob/master/Python102_InputAndSanitization.ipynb)
