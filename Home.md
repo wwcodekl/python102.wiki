@@ -38,6 +38,7 @@ With that, we'll emphasize on:-
 * How functions can be have various parameters with the same name (different signature). It is important to recognize which is a function and learn how to use help keyword to use the built-in function
 * How we can simply import classes written by others
 * [Functions and Modules](https://github.com/wwcodekl/python102/blob/master/Python102_FunctionAndModule.ipynb)
+* Complete the rest of to-do list program
 
 ## What you'll learn
 * How to create simple program with the basics
