@@ -62,3 +62,6 @@ Some fun project for beginners:-
 * [How to think like a computer scientist](http://interactivepython.org/runestone/static/thinkcspy/index.html)
 * [Automate the Boring Stuff](https://automatetheboringstuff.com)
 * [Austin Bingham](https://app.pluralsight.com/profile/author/austin-bingham) and [Robert Smallshire](https://github.com/rob-smallshire)
+
+## Recommended Blogs
+* [Jeff Knupp](https://jeffknupp.com/)
