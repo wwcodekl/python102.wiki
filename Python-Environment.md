@@ -37,7 +37,7 @@ By convention, files that contain Python programs have names that end with `.py`
 ### Command Line Interface (CLI)
 The command-line interface, sometimes referred to as the CLI, is a tool into which you can type text commands to perform specific tasks—in contrast to the mouse's pointing and clicking on menus and buttons. 
 
-The application or user interface that accepts your typed responses and displays the data on the screen is called a `shell`. The most common these days is the Bash shell, which is the default on Linux and Mac systems in the Terminal application. By default, Windows systems only include the anemic Command Prompt application (which is nowhere near the power of Bash).
+The application or user interface that accepts your typed responses and displays the data on the screen is called a `shell`. The most common these days is the Bash shell, which is the default on Linux and Mac systems in the Terminal application. By default, Windows systems only include the anemic Command Prompt application (which is nowhere near the power of Bash). However, Microsoft has come a long way and introduce a new Bash Shell [in Windows 10](https://www.howtogeek.com/265900/everything-you-can-do-with-windows-10s-new-bash-shell/)
 
 ![Shell](https://i.stack.imgur.com/OxQZi.gif)
 
